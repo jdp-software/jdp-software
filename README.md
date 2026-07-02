@@ -1,41 +1,18 @@
-# Hi there, I'm Johan David Pedroza | Software Developer 👋
+# Hi there, I'm Johan Pedroza 👋
 
-<p align="left">
-  <img src="https://shields.io" alt="Status">
-</p>
+I am a Technical Systems Student from Cali, Colombia, specialized in backend automation and modern web interfaces. I focus on writing clean, efficient, and well-documented code to solve real-world problems.
 
-I am a passionate Systems and Software Development student based in Cali, Colombia. I specialize in building efficient backend automation scripts, structuring relational databases, and designing modern responsive web interfaces.
+## 🚀 Tech Stack
 
-As the founder of **JDP Tech**, my goal is to deliver clean, scalable, and optimized code that solves real-world business challenges globally.
+### Backend & Databases
+![Python](https://shields.io)
+![SQL](https://shields.io)
 
----
-
-### 🛠️ Core Tech Stack
-
-<p align="left">
-  <!-- Languages -->
-  <img src="https://shields.io" alt="Python">
-  <img src="https://shields.io" alt="HTML5">
-  <img src="https://shields.io" alt="CSS3">
-  
-  <!-- Databases -->
-  <img src="https://shields.io" alt="MySQL">
-  <img src="https://shields.io" alt="PostgreSQL">
-  
-  <!-- Tools -->
-  <img src="https://shields.io" alt="Git">
-  <img src="https://shields.io" alt="GitHub">
-</p>
+### Frontend & Tools
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
 
 ---
-
-### 📈 Current Metrics & Focus
-- 🚀 **Currently building:** Scalable Python scripts and responsive frontend interfaces.
-- ⚙️ **AI Assisted Workflow:** Utilizing cutting-edge tools (Cursor, Copilot) to ensure fast delivery, zero bugs, and professional documentation.
-- 🌐 **Global Communication:** Fully capable of managing projects, technical requirements, and documentation entirely in English.
-
----
-
-<p align="center">
-  <i>"Clean code always looks like it was written by someone who cares." — Michael Feathers</i>
-</p>
+*Note: This profile is legally managed and overseen by my parents/legal guardians.*
