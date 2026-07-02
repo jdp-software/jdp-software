@@ -5,14 +5,14 @@ I am a Technical Systems Student from Cali, Colombia, specialized in backend aut
 ## 🚀 Tech Stack
 
 ### Backend & Databases
-![Python](https://shields.io)
-![SQL](https://shields.io)
+<img src="https://shields.io" alt="Python" height="35" />&nbsp;
+<img src="https://shields.io" alt="SQL" height="35" />
 
 ### Frontend & Tools
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+<img src="https://shields.io" alt="HTML5" height="35" />&nbsp;
+<img src="https://shields.io" alt="CSS3" height="35" />&nbsp;
+<img src="https://shields.io" alt="Git" height="35" />&nbsp;
+<img src="https://shields.io" alt="GitHub" height="35" />
 
 ---
 *Note: This profile is legally managed and overseen by my parents/legal guardians.*
