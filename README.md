@@ -2,17 +2,13 @@
 
 I am a Technical Systems Student from Cali, Colombia, specialized in backend automation and modern web interfaces. I focus on writing clean, efficient, and well-documented code to solve real-world problems.
 
-## 🚀 Tech Stack
+## 🚀 Tech Stack & Tools
 
-### Backend & Databases
-<img src="https://shields.io" alt="Python" height="35" />&nbsp;
-<img src="https://shields.io" alt="SQL" height="35" />
-
-### Frontend & Tools
-<img src="https://shields.io" alt="HTML5" height="35" />&nbsp;
-<img src="https://shields.io" alt="CSS3" height="35" />&nbsp;
-<img src="https://shields.io" alt="Git" height="35" />&nbsp;
-<img src="https://shields.io" alt="GitHub" height="35" />
+| Category | Technologies |
+| :--- | :--- |
+| **Backend & Databases** | `🐍 Python 3` &bull; `🗄️ SQL (PostgreSQL / MySQL)` |
+| **Frontend Development** | `🌐 HTML5` &bull; `🎨 CSS3 (Responsive Design)` |
+| **Workflow & DevOps** | `🌿 Git` &bull; `🐙 GitHub (Version Control)` |
 
 ---
 *Note: This profile is legally managed and overseen by my parents/legal guardians.*
